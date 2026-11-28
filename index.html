@@ -95,6 +95,37 @@ nav::-webkit-scrollbar{display:none}
 .pcode{font-family:monospace;font-size:.75rem;font-weight:700;margin-bottom:3px}
 .pname{font-size:.78rem;font-weight:700;margin-bottom:4px}
 .pdesc{font-size:.68rem;color:#7a8ba3;line-height:1.4}
+.pics{display:flex;flex-wrap:wrap;gap:14px;padding:8px 6px;margin-bottom:.8rem}
+.pic{width:46px;height:46px;transform:rotate(45deg);background:#fff;border:4px solid #e11d2a;border-radius:3px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.pic span{transform:rotate(-45deg);font-size:1.25rem;line-height:1}
+.pic.sm{width:22px;height:22px;border-width:2px}
+.pic.sm span{font-size:.62rem}
+.pic span.o{display:flex;flex-direction:column;align-items:center}
+.pic span.o i{display:block;width:15px;height:8px;border:2px solid #111;border-radius:50%;margin-top:-4px}
+.pic.sm span.o i{width:8px;height:4px;border-width:1px;margin-top:-2px}
+.mpics{display:flex;gap:9px;padding:6px 4px 2px;margin-top:.6rem}
+.pg9{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.6rem;margin-bottom:1rem}
+.pk{background:#111827;border:1px solid #1e2d45;border-radius:8px;padding:1rem .7rem;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.pk .pkc{font-family:monospace;font-size:.65rem;color:#00c2ff}
+.pk .pkn{font-size:.78rem;font-weight:700}
+.pk .pkd{font-size:.68rem;color:#7a8ba3;line-height:1.4}
+.sw{display:inline-block;font-family:monospace;font-weight:700;font-size:.75rem;letter-spacing:.08em;padding:4px 10px;border-radius:4px;margin-bottom:.8rem}
+.sw-p{background:rgba(255,60,60,.15);color:#ff6b6b;border:1px solid rgba(255,60,60,.4)}
+.sw-a{background:rgba(255,194,70,.12);color:#ffc246;border:1px solid rgba(255,194,70,.4)}
+.hl{list-style:none;margin-bottom:1rem}
+.hl li{display:flex;gap:10px;background:#1a2235;border-radius:5px;padding:.5rem .7rem;margin-bottom:.35rem;font-size:.78rem;line-height:1.45}
+.hl b{font-family:monospace;font-size:.7rem;color:#ff6b6b;min-width:68px;flex-shrink:0;padding-top:1px}
+.hl.p b{color:#00e87a;min-width:112px}
+.cls{font-size:.72rem;color:#7a8ba3;font-family:monospace;margin-bottom:.8rem;line-height:1.6}
+.sga{margin-top:2rem}
+.sga .sub{font-size:1rem;font-weight:700;margin:1.4rem 0 .7rem}
+.mx td,.mx th{text-align:center}
+.mx td:first-child,.mx th:first-child{text-align:left}
+.dot{color:#ff6b6b;font-size:1rem}
+.fds{display:grid;grid-template-columns:1fr 1fr;gap:.35rem}
+.fds div{background:#1a2235;border-radius:5px;padding:.45rem .7rem;font-size:.75rem}
+.fds b{font-family:monospace;color:#00c2ff;margin-right:6px}
+@media(max-width:500px){.fds{grid-template-columns:1fr}}
 @media(max-width:500px){.fg{grid-template-columns:1fr}.sl{grid-template-columns:1fr}.main{padding:.8rem}}
 </style>
 </head>
@@ -129,32 +160,108 @@ nav::-webkit-scrollbar{display:none}
       <div class="cn">Dióxido de Cloro</div>
       <div class="cd">Gas amarillo-verdoso, oxidante extremadamente peligroso. Principal riesgo del área.</div>
       <div class="tags"><span class="tag">Gas</span><span class="tag">Oxidante</span><span class="tag">TLV: 0.1 ppm</span></div>
+      <div class="mpics"><div class="pic sm" title="GHS03"><span class="o">🔥<i></i></span></div><div class="pic sm" title="GHS04"><span>🧯</span></div><div class="pic sm" title="GHS05"><span>🧪</span></div><div class="pic sm" title="GHS06"><span>☠️</span></div><div class="pic sm" title="GHS09"><span>🐟</span></div></div>
     </div>
     <div class="card" onclick="openM('h2o2')" style="border-top:3px solid #ffc246">
       <div class="cf" style="color:#ffc246">H₂O₂</div>
       <div class="cn">Peróxido de Hidrógeno</div>
       <div class="cd">Líquido oxidante. En concentraciones industriales causa quemaduras graves.</div>
       <div class="tags"><span class="tag">Líquido</span><span class="tag">Oxidante</span><span class="tag">TLV: 1 ppm</span></div>
+      <div class="mpics"><div class="pic sm" title="GHS03"><span class="o">🔥<i></i></span></div><div class="pic sm" title="GHS05"><span>🧪</span></div><div class="pic sm" title="GHS07"><span>❗</span></div></div>
     </div>
     <div class="card" onclick="openM('naoh')" style="border-top:3px solid #c084fc">
       <div class="cf" style="color:#c084fc">NaOH</div>
       <div class="cn">Soda Cáustica</div>
       <div class="cd">Fuertemente corrosiva. Quemaduras severas en piel, ojos y vías respiratorias.</div>
       <div class="tags"><span class="tag">Corrosivo</span><span class="tag">Alcalino</span></div>
+      <div class="mpics"><div class="pic sm" title="GHS05"><span>🧪</span></div></div>
     </div>
     <div class="card" onclick="openM('naocl')" style="border-top:3px solid #00c2ff">
       <div class="cf" style="color:#00c2ff">NaOCl</div>
       <div class="cn">Hipoclorito de Sodio</div>
       <div class="cd">Libera cloro gas en contacto con ácidos. Corrosivo para piel y mucosas.</div>
       <div class="tags"><span class="tag">Oxidante</span><span class="tag">Irritante</span></div>
+      <div class="mpics"><div class="pic sm" title="GHS05"><span>🧪</span></div><div class="pic sm" title="GHS09"><span>🐟</span></div></div>
     </div>
     <div class="card" onclick="openM('h2so4')" style="border-top:3px solid #fb923c">
       <div class="cf" style="color:#fb923c">H₂SO₄</div>
       <div class="cn">Ácido Sulfúrico</div>
       <div class="cd">Ácido fuerte, corrosivo. Reacción violenta con agua. Usado en ajuste de pH.</div>
       <div class="tags"><span class="tag">Ácido fuerte</span><span class="tag">TLV: 0.2 mg/m³</span></div>
+      <div class="mpics"><div class="pic sm" title="GHS05"><span>🧪</span></div></div>
     </div>
   </div>
+  <!-- SGA / GHS -->
+  <div class="sga" id="sga">
+    <div class="sh">🔶 Sistema Globalmente Armonizado (SGA / GHS)</div>
+    <div class="al al-g">
+      <div class="ai">📘</div>
+      <div class="at"><strong>¿Qué es el SGA?</strong> Es el sistema de la ONU para clasificar los productos químicos según sus peligros y comunicarlos de la misma forma en todo el mundo, mediante etiquetas y Fichas de Datos de Seguridad (FDS). En Argentina se adoptó para los lugares de trabajo por la Res. SRT N.° 801/2015.</div>
+    </div>
+
+    <div class="sub">Elementos de la etiqueta SGA</div>
+    <div class="sl" style="margin-bottom:1rem">
+      <div class="si"><div class="sk">PICTOGRAMA</div>Rombo con borde rojo y símbolo negro sobre fondo blanco. Indica el tipo de peligro.</div>
+      <div class="si"><div class="sk">PALABRA DE ADVERTENCIA</div><b style="color:#ff6b6b">PELIGRO</b> para las categorías más graves; <b style="color:#ffc246">ATENCIÓN</b> para las menos graves.</div>
+      <div class="si"><div class="sk">INDICACIONES DE PELIGRO (H)</div>Frases con código H que describen el peligro. Ej.: H314 = provoca quemaduras graves.</div>
+      <div class="si"><div class="sk">CONSEJOS DE PRUDENCIA (P)</div>Frases con código P sobre prevención, respuesta, almacenamiento y eliminación.</div>
+      <div class="si"><div class="sk">IDENTIFICACIÓN DEL PRODUCTO</div>Nombre químico, N.° CAS y componentes peligrosos.</div>
+      <div class="si"><div class="sk">PROVEEDOR</div>Nombre, dirección y teléfono del fabricante o proveedor.</div>
+    </div>
+
+    <div class="sub">Los 9 pictogramas del SGA</div>
+    <div class="pg9">
+      <div class="pk"><div class="pic" title="GHS01"><span>💥</span></div><div class="pkc">GHS01</div><div class="pkn">Explosivo</div><div class="pkd">Explosivos, autorreactivos, peróxidos orgánicos</div></div>
+      <div class="pk"><div class="pic" title="GHS02"><span>🔥</span></div><div class="pkc">GHS02</div><div class="pkn">Inflamable</div><div class="pkd">Gases, líquidos y sólidos inflamables, pirofóricos</div></div>
+      <div class="pk"><div class="pic" title="GHS03"><span class="o">🔥<i></i></span></div><div class="pkc">GHS03</div><div class="pkn">Comburente</div><div class="pkd">Oxidantes: provocan o agravan un incendio</div></div>
+      <div class="pk"><div class="pic" title="GHS04"><span>🧯</span></div><div class="pkc">GHS04</div><div class="pkn">Gas a presión</div><div class="pkd">Gases comprimidos, licuados o disueltos</div></div>
+      <div class="pk"><div class="pic" title="GHS05"><span>🧪</span></div><div class="pkc">GHS05</div><div class="pkn">Corrosivo</div><div class="pkd">Quemaduras en piel, lesión ocular grave, corrosión de metales</div></div>
+      <div class="pk"><div class="pic" title="GHS06"><span>☠️</span></div><div class="pkc">GHS06</div><div class="pkn">Toxicidad aguda</div><div class="pkd">Mortal o tóxico por ingestión, contacto o inhalación</div></div>
+      <div class="pk"><div class="pic" title="GHS07"><span>❗</span></div><div class="pkc">GHS07</div><div class="pkn">Atención</div><div class="pkd">Irritante, nocivo, sensibilizante cutáneo, narcótico</div></div>
+      <div class="pk"><div class="pic" title="GHS08"><span>🧍</span></div><div class="pkc">GHS08</div><div class="pkn">Peligro para la salud</div><div class="pkd">Cancerígeno, mutágeno, tóxico para la reproducción o un órgano, sensibilizante respiratorio</div></div>
+      <div class="pk"><div class="pic" title="GHS09"><span>🐟</span></div><div class="pkc">GHS09</div><div class="pkn">Medio ambiente</div><div class="pkd">Tóxico para organismos acuáticos</div></div>
+    </div>
+
+    <div class="sub">Pictogramas presentes en el área de blanqueamiento</div>
+    <div style="overflow-x:auto;border:1px solid #1e2d45;border-radius:8px;margin-bottom:.6rem">
+      <table class="tbl mx">
+        <thead><tr><th>AGENTE</th><th>GHS03</th><th>GHS04</th><th>GHS05</th><th>GHS06</th><th>GHS07</th><th>GHS09</th><th>ADVERTENCIA</th></tr></thead>
+        <tbody>
+          <tr><td><span style="font-family:monospace;color:#ff5c3a">ClO₂</span> Dióxido de Cloro</td><td><span class="dot">◆</span></td><td><span class="dot">◆</span></td><td><span class="dot">◆</span></td><td><span class="dot">◆</span></td><td><span style="color:#1e2d45">—</span></td><td><span class="dot">◆</span></td><td><span class="rc rc-c">PELIGRO</span></td></tr>
+          <tr><td><span style="font-family:monospace;color:#ffc246">H₂O₂</span> Peróxido de Hidrógeno</td><td><span class="dot">◆</span></td><td><span style="color:#1e2d45">—</span></td><td><span class="dot">◆</span></td><td><span style="color:#1e2d45">—</span></td><td><span class="dot">◆</span></td><td><span style="color:#1e2d45">—</span></td><td><span class="rc rc-c">PELIGRO</span></td></tr>
+          <tr><td><span style="font-family:monospace;color:#c084fc">NaOH</span> Hidróxido de Sodio</td><td><span style="color:#1e2d45">—</span></td><td><span style="color:#1e2d45">—</span></td><td><span class="dot">◆</span></td><td><span style="color:#1e2d45">—</span></td><td><span style="color:#1e2d45">—</span></td><td><span style="color:#1e2d45">—</span></td><td><span class="rc rc-c">PELIGRO</span></td></tr>
+          <tr><td><span style="font-family:monospace;color:#00c2ff">NaOCl</span> Hipoclorito de Sodio</td><td><span style="color:#1e2d45">—</span></td><td><span style="color:#1e2d45">—</span></td><td><span class="dot">◆</span></td><td><span style="color:#1e2d45">—</span></td><td><span style="color:#1e2d45">—</span></td><td><span class="dot">◆</span></td><td><span class="rc rc-c">PELIGRO</span></td></tr>
+          <tr><td><span style="font-family:monospace;color:#fb923c">H₂SO₄</span> Ácido Sulfúrico</td><td><span style="color:#1e2d45">—</span></td><td><span style="color:#1e2d45">—</span></td><td><span class="dot">◆</span></td><td><span style="color:#1e2d45">—</span></td><td><span style="color:#1e2d45">—</span></td><td><span style="color:#1e2d45">—</span></td><td><span class="rc rc-c">PELIGRO</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color:#7a8ba3;font-size:.72rem;margin-bottom:1rem">GHS03 Comburente · GHS04 Gas a presión · GHS05 Corrosivo · GHS06 Toxicidad aguda · GHS07 Atención · GHS09 Medio ambiente. Tocá cada tarjeta de arriba para ver las frases H y P de cada agente.</p>
+
+    <div class="sub">Las 16 secciones de la FDS (SGA)</div>
+    <div class="fds">
+      <div><b>1</b>Identificación del producto y proveedor</div>
+      <div><b>2</b>Identificación de los peligros</div>
+      <div><b>3</b>Composición / información de componentes</div>
+      <div><b>4</b>Primeros auxilios</div>
+      <div><b>5</b>Medidas de lucha contra incendios</div>
+      <div><b>6</b>Medidas en caso de vertido accidental</div>
+      <div><b>7</b>Manipulación y almacenamiento</div>
+      <div><b>8</b>Controles de exposición / protección personal</div>
+      <div><b>9</b>Propiedades físicas y químicas</div>
+      <div><b>10</b>Estabilidad y reactividad</div>
+      <div><b>11</b>Información toxicológica</div>
+      <div><b>12</b>Información ecotoxicológica</div>
+      <div><b>13</b>Consideraciones sobre la eliminación</div>
+      <div><b>14</b>Información relativa al transporte</div>
+      <div><b>15</b>Información reglamentaria</div>
+      <div><b>16</b>Otras informaciones</div>
+    </div>
+    <div class="al al-w" style="margin-top:1rem">
+      <div class="ai">⚠️</div>
+      <div class="at"><strong>Toda la información de esta sección es orientativa.</strong> La clasificación exacta depende de la concentración del producto. Ante cualquier duda, consultar la FDS vigente del proveedor.</div>
+    </div>
+  </div>
+
 </div>
 
 <!-- EPP -->
@@ -553,6 +660,15 @@ nav::-webkit-scrollbar{display:none}
         <div class="fi"><div class="fl">DENSIDAD</div><div class="fv">2.4 veces el aire (se acumula abajo)</div></div>
         <div class="fi"><div class="fl">NÚMERO ONU</div><div class="fv">UN 9084 (solución)</div></div>
       </div>
+      <div class="ft">CLASIFICACIÓN SGA / GHS</div>
+      <div class="pics"><div class="pic" title="GHS03"><span class="o">🔥<i></i></span></div><div class="pic" title="GHS04"><span>🧯</span></div><div class="pic" title="GHS05"><span>🧪</span></div><div class="pic" title="GHS06"><span>☠️</span></div><div class="pic" title="GHS09"><span>🐟</span></div></div>
+      <div class="sw sw-p">⚠ PELIGRO</div>
+      <div class="cls">Gas comburente cat. 1 · Gas a presión · Toxicidad aguda inhalatoria cat. 2 · Corrosión cutánea cat. 1B · Peligro acuático agudo cat. 1</div>
+      <div class="ft">INDICACIONES DE PELIGRO (H)</div>
+      <ul class="hl"><li><b>H270</b>Puede provocar o agravar un incendio; comburente.</li><li><b>H280</b>Contiene gas a presión; peligro de explosión en caso de calentamiento.</li><li><b>H330</b>Mortal en caso de inhalación.</li><li><b>H314</b>Provoca quemaduras graves en la piel y lesiones oculares graves.</li><li><b>H400</b>Muy tóxico para los organismos acuáticos.</li></ul>
+      <div class="ft">CONSEJOS DE PRUDENCIA (P)</div>
+      <ul class="hl p"><li><b>P210</b>Mantener alejado del calor, chispas, llamas y otras fuentes de ignición. No fumar.</li><li><b>P220</b>Mantener alejado de la ropa y otros materiales combustibles.</li><li><b>P244</b>Mantener válvulas y conexiones libres de aceite y grasa.</li><li><b>P260</b>No respirar el gas, la niebla, los vapores o el aerosol.</li><li><b>P280</b>Usar guantes, ropa, gafas y máscara de protección.</li><li><b>P304+P340</b>EN CASO DE INHALACIÓN: llevar a la persona al aire libre y mantenerla en posición que facilite la respiración.</li><li><b>P305+P351+P338</b>EN CASO DE CONTACTO CON LOS OJOS: enjuagar con agua varios minutos. Quitar lentes de contacto si es fácil. Seguir enjuagando.</li><li><b>P310</b>Llamar inmediatamente a un centro de toxicología o a un médico.</li><li><b>P273</b>Evitar su liberación al medio ambiente.</li><li><b>P403</b>Almacenar en un lugar bien ventilado.</li></ul>
+      <div class="al al-w"><div class="ai">ℹ️</div><div class="at">Clasificación del ClO₂ como gas. En planta se maneja en solución acuosa: verificar la FDS del proveedor.</div></div>
       <div class="ft">PELIGROS</div>
       <div class="al al-d"><div class="ai">☠️</div><div class="at"><strong>Extremadamente tóxico por inhalación.</strong> Causa edema pulmonar agudo. Los efectos pueden aparecer horas después de la exposición. No existe antídoto específico.</div></div>
       <div class="al al-w"><div class="ai">⚡</div><div class="at"><strong>Fuerte oxidante.</strong> Reacciona violentamente con materiales orgánicos y sustancias reductoras. Puede causar incendio o explosión.</div></div>
@@ -585,6 +701,15 @@ nav::-webkit-scrollbar{display:none}
         <div class="fi"><div class="fl">PELIGRO PRINCIPAL</div><div class="fv">Oxidante fuerte, corrosivo</div></div>
         <div class="fi"><div class="fl">NÚMERO ONU</div><div class="fv">UN 2014</div></div>
       </div>
+      <div class="ft">CLASIFICACIÓN SGA / GHS</div>
+      <div class="pics"><div class="pic" title="GHS03"><span class="o">🔥<i></i></span></div><div class="pic" title="GHS05"><span>🧪</span></div><div class="pic" title="GHS07"><span>❗</span></div></div>
+      <div class="sw sw-p">⚠ PELIGRO</div>
+      <div class="cls">Líquido comburente cat. 1 (≥70%) / cat. 2 (50–70%) · Toxicidad aguda oral e inhalatoria cat. 4 · Corrosión cutánea cat. 1A/1B · STOT exposición única cat. 3 (vías respiratorias) · Peligro acuático crónico cat. 3</div>
+      <div class="ft">INDICACIONES DE PELIGRO (H)</div>
+      <ul class="hl"><li><b>H271</b>Puede provocar un incendio o una explosión; muy comburente.</li><li><b>H272</b>Puede agravar un incendio; comburente.</li><li><b>H302</b>Nocivo en caso de ingestión.</li><li><b>H332</b>Nocivo en caso de inhalación.</li><li><b>H314</b>Provoca quemaduras graves en la piel y lesiones oculares graves.</li><li><b>H335</b>Puede irritar las vías respiratorias.</li><li><b>H412</b>Nocivo para los organismos acuáticos, con efectos nocivos duraderos.</li></ul>
+      <div class="ft">CONSEJOS DE PRUDENCIA (P)</div>
+      <ul class="hl p"><li><b>P210</b>Mantener alejado del calor, chispas, llamas y otras fuentes de ignición. No fumar.</li><li><b>P220</b>Mantener alejado de la ropa y otros materiales combustibles.</li><li><b>P260</b>No respirar el gas, la niebla, los vapores o el aerosol.</li><li><b>P280</b>Usar guantes, ropa, gafas y máscara de protección.</li><li><b>P301+P330+P331</b>EN CASO DE INGESTIÓN: enjuagar la boca. NO provocar el vómito.</li><li><b>P303+P361+P353</b>EN CASO DE CONTACTO CON LA PIEL: quitar inmediatamente la ropa contaminada. Enjuagar la piel con agua.</li><li><b>P305+P351+P338</b>EN CASO DE CONTACTO CON LOS OJOS: enjuagar con agua varios minutos. Quitar lentes de contacto si es fácil. Seguir enjuagando.</li><li><b>P310</b>Llamar inmediatamente a un centro de toxicología o a un médico.</li><li><b>P370+P378</b>En caso de incendio: usar agua abundante para la extinción.</li></ul>
+      <div class="al al-w"><div class="ai">ℹ️</div><div class="at">H271 corresponde a concentraciones ≥70%; H272 a 50–70%.</div></div>
       <div class="ft">PELIGROS</div>
       <div class="al al-d"><div class="ai">🔥</div><div class="at"><strong>Oxidante fuerte.</strong> En contacto con materiales orgánicos puede causar ignición espontánea. La descomposición genera oxígeno y calor.</div></div>
       <div class="al al-w"><div class="ai">⚠️</div><div class="at"><strong>Corrosivo en alta concentración.</strong> Provoca quemaduras en piel y ojos. Blanqueamiento de la piel es señal de exposición aunque no haya dolor inmediato.</div></div>
@@ -617,6 +742,14 @@ nav::-webkit-scrollbar{display:none}
         <div class="fi"><div class="fl">TEMPERATURA PROCESO</div><div class="fv">60–80°C</div></div>
         <div class="fi"><div class="fl">NÚMERO ONU</div><div class="fv">UN 1824</div></div>
       </div>
+      <div class="ft">CLASIFICACIÓN SGA / GHS</div>
+      <div class="pics"><div class="pic" title="GHS05"><span>🧪</span></div></div>
+      <div class="sw sw-p">⚠ PELIGRO</div>
+      <div class="cls">Corrosivo para metales cat. 1 · Corrosión cutánea cat. 1A · Lesión ocular grave cat. 1</div>
+      <div class="ft">INDICACIONES DE PELIGRO (H)</div>
+      <ul class="hl"><li><b>H290</b>Puede ser corrosivo para los metales.</li><li><b>H314</b>Provoca quemaduras graves en la piel y lesiones oculares graves.</li><li><b>H318</b>Provoca lesiones oculares graves.</li></ul>
+      <div class="ft">CONSEJOS DE PRUDENCIA (P)</div>
+      <ul class="hl p"><li><b>P234</b>Conservar únicamente en el recipiente original.</li><li><b>P260</b>No respirar el gas, la niebla, los vapores o el aerosol.</li><li><b>P280</b>Usar guantes, ropa, gafas y máscara de protección.</li><li><b>P301+P330+P331</b>EN CASO DE INGESTIÓN: enjuagar la boca. NO provocar el vómito.</li><li><b>P303+P361+P353</b>EN CASO DE CONTACTO CON LA PIEL: quitar inmediatamente la ropa contaminada. Enjuagar la piel con agua.</li><li><b>P305+P351+P338</b>EN CASO DE CONTACTO CON LOS OJOS: enjuagar con agua varios minutos. Quitar lentes de contacto si es fácil. Seguir enjuagando.</li><li><b>P310</b>Llamar inmediatamente a un centro de toxicología o a un médico.</li><li><b>P390</b>Absorber el vertido para que no dañe otros materiales.</li></ul>
       <div class="ft">PELIGROS</div>
       <div class="al al-d"><div class="ai">☠️</div><div class="at"><strong>Quemaduras sin dolor inicial.</strong> El NaOH penetra profundamente en tejidos antes de causar dolor. La ausencia de ardor no significa ausencia de lesión.</div></div>
       <div class="al al-w"><div class="ai">⚠️</div><div class="at"><strong>Reacción exotérmica con ácidos.</strong> El contacto accidental con H₂SO₄ u otros ácidos genera calor intenso y salpicaduras.</div></div>
@@ -649,6 +782,15 @@ nav::-webkit-scrollbar{display:none}
         <div class="fi"><div class="fl">PELIGRO PRINCIPAL</div><div class="fv">Liberación de Cl₂ con ácidos</div></div>
         <div class="fi"><div class="fl">NÚMERO ONU</div><div class="fv">UN 1791</div></div>
       </div>
+      <div class="ft">CLASIFICACIÓN SGA / GHS</div>
+      <div class="pics"><div class="pic" title="GHS05"><span>🧪</span></div><div class="pic" title="GHS09"><span>🐟</span></div></div>
+      <div class="sw sw-p">⚠ PELIGRO</div>
+      <div class="cls">Corrosivo para metales cat. 1 · Corrosión cutánea cat. 1B · Lesión ocular grave cat. 1 · Peligro acuático agudo y crónico cat. 1</div>
+      <div class="ft">INDICACIONES DE PELIGRO (H)</div>
+      <ul class="hl"><li><b>H290</b>Puede ser corrosivo para los metales.</li><li><b>H314</b>Provoca quemaduras graves en la piel y lesiones oculares graves.</li><li><b>H318</b>Provoca lesiones oculares graves.</li><li><b>H400</b>Muy tóxico para los organismos acuáticos.</li><li><b>H410</b>Muy tóxico para los organismos acuáticos, con efectos nocivos duraderos.</li></ul>
+      <div class="ft">CONSEJOS DE PRUDENCIA (P)</div>
+      <ul class="hl p"><li><b>P234</b>Conservar únicamente en el recipiente original.</li><li><b>P260</b>No respirar el gas, la niebla, los vapores o el aerosol.</li><li><b>P273</b>Evitar su liberación al medio ambiente.</li><li><b>P280</b>Usar guantes, ropa, gafas y máscara de protección.</li><li><b>P303+P361+P353</b>EN CASO DE CONTACTO CON LA PIEL: quitar inmediatamente la ropa contaminada. Enjuagar la piel con agua.</li><li><b>P305+P351+P338</b>EN CASO DE CONTACTO CON LOS OJOS: enjuagar con agua varios minutos. Quitar lentes de contacto si es fácil. Seguir enjuagando.</li><li><b>P310</b>Llamar inmediatamente a un centro de toxicología o a un médico.</li><li><b>P391</b>Recoger el vertido.</li></ul>
+      <div class="al al-w"><div class="ai">ℹ️</div><div class="at">Información suplementaria: en contacto con ácidos libera gases tóxicos (Cl₂).</div></div>
       <div class="ft">PELIGROS</div>
       <div class="al al-d"><div class="ai">☣️</div><div class="at"><strong>NUNCA mezclar con ácidos.</strong> El contacto con H₂SO₄, HCl u otros ácidos libera gas cloro (Cl₂) en forma inmediata y masiva. Riesgo de intoxicación grave.</div></div>
       <div class="al al-w"><div class="ai">⚠️</div><div class="at"><strong>Corrosivo para piel y mucosas.</strong> Irritación severa en ojos, nariz y garganta. En espacios cerrados los vapores se acumulan rápidamente.</div></div>
@@ -681,6 +823,15 @@ nav::-webkit-scrollbar{display:none}
         <div class="fi"><div class="fl">PELIGRO PRINCIPAL</div><div class="fv">Quemaduras, vapores ácidos</div></div>
         <div class="fi"><div class="fl">NÚMERO ONU</div><div class="fv">UN 1830</div></div>
       </div>
+      <div class="ft">CLASIFICACIÓN SGA / GHS</div>
+      <div class="pics"><div class="pic" title="GHS05"><span>🧪</span></div></div>
+      <div class="sw sw-p">⚠ PELIGRO</div>
+      <div class="cls">Corrosivo para metales cat. 1 · Corrosión cutánea cat. 1A · Lesión ocular grave cat. 1</div>
+      <div class="ft">INDICACIONES DE PELIGRO (H)</div>
+      <ul class="hl"><li><b>H290</b>Puede ser corrosivo para los metales.</li><li><b>H314</b>Provoca quemaduras graves en la piel y lesiones oculares graves.</li><li><b>H318</b>Provoca lesiones oculares graves.</li></ul>
+      <div class="ft">CONSEJOS DE PRUDENCIA (P)</div>
+      <ul class="hl p"><li><b>P234</b>Conservar únicamente en el recipiente original.</li><li><b>P260</b>No respirar el gas, la niebla, los vapores o el aerosol.</li><li><b>P280</b>Usar guantes, ropa, gafas y máscara de protección.</li><li><b>P301+P330+P331</b>EN CASO DE INGESTIÓN: enjuagar la boca. NO provocar el vómito.</li><li><b>P303+P361+P353</b>EN CASO DE CONTACTO CON LA PIEL: quitar inmediatamente la ropa contaminada. Enjuagar la piel con agua.</li><li><b>P305+P351+P338</b>EN CASO DE CONTACTO CON LOS OJOS: enjuagar con agua varios minutos. Quitar lentes de contacto si es fácil. Seguir enjuagando.</li><li><b>P310</b>Llamar inmediatamente a un centro de toxicología o a un médico.</li><li><b>P390</b>Absorber el vertido para que no dañe otros materiales.</li></ul>
+      <div class="al al-w"><div class="ai">ℹ️</div><div class="at">Clasificación para soluciones ≥15%. Entre 5% y 15% se clasifica como irritante (H315, H319) con pictograma GHS07 y palabra ATENCIÓN.</div></div>
       <div class="ft">PELIGROS</div>
       <div class="al al-d"><div class="ai">🔥</div><div class="at"><strong>Reacción violenta con agua.</strong> Agregar agua al ácido concentrado genera calor explosivo y salpicaduras. Siempre agregar ácido al agua, nunca al revés.</div></div>
       <div class="al al-w"><div class="ai">⚠️</div><div class="at"><strong>Quemaduras inmediatas y profundas.</strong> A diferencia del NaOH, el dolor es inmediato e intenso. Los vapores irritan severamente las vías respiratorias.</div></div>
